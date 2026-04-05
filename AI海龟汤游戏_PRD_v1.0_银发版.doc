@@ -1,0 +1,603 @@
+﻿
+                        <html xmlns:o='urn:schemas-microsoft-com:office:office' 
+                              xmlns:w='urn:schemas-microsoft-com:office:word' 
+                              xmlns='http://www.w3.org/TR/REC-html40'>
+                        <head>
+                            <meta charset="utf-8">
+                            <title>AI海龟汤游戏PRD</title>
+                            <style>
+                                body { 
+                                    font-family: "Microsoft YaHei", "PingFang SC", sans-serif; 
+                                    font-size: 12pt; 
+                                    line-height: 1.8; 
+                                    color: #333;
+                                    margin: 40px;
+                                }
+                                h1 { 
+                                    font-size: 24pt; 
+                                    color: #2D1F14; 
+                                    text-align: center;
+                                    margin-bottom: 8px;
+                                }
+                                h2 { 
+                                    font-size: 18pt; 
+                                    color: #2D1F14; 
+                                    border-bottom: 2px solid #E8DDD0;
+                                    padding-bottom: 8px;
+                                    margin-top: 36px;
+                                }
+                                h3 { 
+                                    font-size: 14pt; 
+                                    color: #2D1F14; 
+                                    border-left: 4px solid #DAA520;
+                                    padding-left: 12px;
+                                    margin-top: 24px;
+                                }
+                                h4 {
+                                    font-size: 12pt;
+                                    color: #5C4A3A;
+                                    margin-top: 18px;
+                                }
+                                table { 
+                                    width: 100%; 
+                                    border-collapse: collapse; 
+                                    margin: 16px 0;
+                                    font-size: 10pt;
+                                }
+                                th { 
+                                    background-color: #FFF8F0; 
+                                    padding: 10px 14px; 
+                                    text-align: left;
+                                    border: 1px solid #E8DDD0;
+                                    font-weight: bold;
+                                }
+                                td { 
+                                    padding: 8px 14px; 
+                                    border: 1px solid #E8DDD0;
+                                    vertical-align: top;
+                                }
+                                .cover-section {
+                                    text-align: center;
+                                    margin-bottom: 48px;
+                                    padding: 40px 0;
+                                }
+                                .cover-section p {
+                                    margin: 4px 0;
+                                }
+                                .highlight-box {
+                                    background: #FFFAF0;
+                                    border-left: 4px solid #DAA520;
+                                    padding: 12px 16px;
+                                    margin: 16px 0;
+                                    font-size: 11pt;
+                                }
+                                .code-block {
+                                    background: #F5F5F5;
+                                    border: 1px solid #DDD;
+                                    padding: 16px;
+                                    font-family: "Courier New", monospace;
+                                    font-size: 9pt;
+                                    white-space: pre-wrap;
+                                    margin: 16px 0;
+                                }
+                                ul, ol {
+                                    margin: 8px 0 8px 20px;
+                                }
+                                li {
+                                    margin-bottom: 6px;
+                                    font-size: 11pt;
+                                }
+                                .section-number {
+                                    background: #DAA520;
+                                    color: white;
+                                    padding: 2px 10px;
+                                    border-radius: 4px;
+                                    font-size: 10pt;
+                                    font-weight: bold;
+                                }
+                                .tag {
+                                    display: inline-block;
+                                    padding: 2px 8px;
+                                    border-radius: 4px;
+                                    font-size: 9pt;
+                                    font-weight: bold;
+                                }
+                                .tag-p0 { background: #FDEBD0; color: #D4740A; }
+                                .tag-p1 { background: #D4EFDF; color: #1E8449; }
+                                .divider {
+                                    border-top: 1px solid #E8DDD0;
+                                    margin: 32px 0;
+                                }
+                                .footer-text {
+                                    text-align: center;
+                                    color: #888;
+                                    margin-top: 48px;
+                                    font-size: 10pt;
+                                }
+                            </style>
+                        </head>
+                        <body>
+                            <div class="cover-section">
+                                <p style="font-size: 48pt;">🐢</p>
+                                <h1>AI 海龟汤游戏</h1>
+                                <p style="font-size: 14pt; color: #5C4A3A;">产品需求文档 PRD v1.0</p>
+                                <p style="font-size: 10pt; color: #8B7A6B;">银发专属版 · 2025年7月</p>
+                                <br>
+                                <div class="highlight-box" style="display: inline-block; text-align: center;">
+                                    <strong style="color: #DAA520;">核心命题：让长辈们轻松上手、玩得开心、舍不得放下</strong>
+                                </div>
+                                <br><br>
+                                <table style="width: 60%; margin: 0 auto; border: none;">
+                                    <tr><td style="border:none; text-align:right; color:#888;">文档版本：</td><td style="border:none;"><strong>v1.0</strong></td></tr>
+                                    <tr><td style="border:none; text-align:right; color:#888;">目标用户：</td><td style="border:none;"><strong>50+银发人群</strong></td></tr>
+                                    <tr><td style="border:none; text-align:right; color:#888;">更新日期：</td><td style="border:none;"><strong>2025-07</strong></td></tr>
+                                    <tr><td style="border:none; text-align:right; color:#888;">状态：</td><td style="border:none;"><strong>评审中</strong></td></tr>
+                                </table>
+                            </div>
+
+                            <div class="divider"></div>
+
+                            <!-- 第一章 -->
+                            <p><span class="section-number">第一章</span></p>
+                            <h2>一、产品概述与核心设计原则</h2>
+
+                            <h3>1.1 产品定义</h3>
+                            <p>AI海龟汤游戏是一款<strong>面向50+银发人群</strong>的AI推理解谜网页游戏。玩家阅读一段简短的悬疑小故事（「汤面」），然后通过向AI主持人提问（AI只能回答"是"、"否"、"无关"），逐步推理出隐藏的「汤底」真相。</p>
+                            <p>产品追求<strong>极简体验</strong>——不用注册、不用学规则、不用安装App，微信里点开链接就能玩。就像长辈们喜欢的连连看一样容易上手，但提供的是"动脑子"的推理乐趣。</p>
+
+                            <h3>1.2 产品定位</h3>
+                            <table>
+                                <tr><th>维度</th><th>描述</th></tr>
+                                <tr><td><strong>一句话定位</strong></td><td>银发人群的"连连看式"推理小游戏——简单上手、动脑解闷、越玩越想玩</td></tr>
+                                <tr><td><strong>类比理解</strong></td><td>如果连连看锻炼的是眼力，海龟汤锻炼的是脑力和想象力</td></tr>
+                                <tr><td><strong>核心体验</strong></td><td>迷惑 → 摸索 → 卡住 → 被"点拨"一下 → 恍然大悟 → "再来一局！"</td></tr>
+                                <tr><td><strong>设计基调</strong></td><td>简单、温暖、不费力气、有成就感</td></tr>
+                                <tr><td><strong>产品形态</strong></td><td>H5网页（优先微信内浏览器体验），无需安装</td></tr>
+                            </table>
+
+                            <h3>1.3 为什么是银发人群？</h3>
+                            <ul>
+                                <li><strong>💰 有钱有闲</strong>：70后退休人群日均可支配休闲时间充裕，银发经济势头旺盛</li>
+                                <li><strong>🧩 有需求</strong>：连连看、消消乐等轻度益智游戏在中老年群体中极受欢迎，但市场缺少"动脑型"新品类</li>
+                                <li><strong>📱 有能力</strong>：70后普遍已熟悉微信聊天，"聊天式"交互零学习成本</li>
+                                <li><strong>🗣️ 有社交动力</strong>：推理成功后天然想分享给朋友，"你猜得出来吗？"是最好的社交货币</li>
+                                <li><strong>🧠 有益身心</strong>：适度的推理活动有助于保持大脑活跃，子女愿意推荐给父母</li>
+                                <li><strong>🌊 蓝海市场</strong>：目前无任何竞品针对银发群体做过适配和优化</li>
+                            </ul>
+
+                            <h3>1.4 核心体验目标</h3>
+                            <p>让玩家经历完整的情感曲线：</p>
+                            <p style="text-align:center; font-size: 13pt; color: #DAA520;">🤔 迷惑 → 🔍 摸索 → 😣 卡顿 → 💡 被点拨 → 🎯 突破 → 🎉 恍然大悟</p>
+
+                            <h3>1.5 不可妥协的设计原则</h3>
+                            <table>
+                                <tr><th>原则</th><th>含义</th><th>优先级</th></tr>
+                                <tr><td><strong>极简上手</strong></td><td>不用注册、不用学规则、点进来就能玩</td><td><span class="tag tag-p0">P0</span></td></tr>
+                                <tr><td><strong>字大、按钮大、操作少</strong></td><td>所有交互适配中老年用户的视觉和操作习惯</td><td><span class="tag tag-p0">P0</span></td></tr>
+                                <tr><td><strong>卡住不等于失败</strong></td><td>玩家卡住时AI必须主动帮忙，绝不能让人"干瞪眼"</td><td><span class="tag tag-p0">P0</span></td></tr>
+                                <tr><td><strong>不能让玩家主动放弃</strong></td><td>宁可多给提示，也不能让人觉得"太难了我不玩了"</td><td><span class="tag tag-p0">P0</span></td></tr>
+                                <tr><td><strong>有温度感</strong></td><td>AI主持人说话像一个有耐心的老朋友，不像冷冰冰的机器</td><td><span class="tag tag-p1">P1</span></td></tr>
+                                <tr><td><strong>有成就感</strong></td><td>每次推理成功都有仪式感反馈，让人开心、想分享</td><td><span class="tag tag-p1">P1</span></td></tr>
+                                <tr><td><strong>难度期望匹配</strong></td><td>选了什么难度就得到对应挑战，不能言不符实</td><td><span class="tag tag-p1">P1</span></td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第二章 -->
+                            <p><span class="section-number">第二章</span></p>
+                            <h2>二、目标用户</h2>
+
+                            <h3>2.1 核心用户画像</h3>
+                            <table>
+                                <tr><td><strong>年龄</strong></td><td>50~70岁，以退休或半退休人群为主</td></tr>
+                                <tr><td><strong>典型代表</strong></td><td>"我妈和我的长辈们"——喜欢连连看、消消乐，每天花1~2小时玩手机小游戏</td></tr>
+                                <tr><td><strong>设备习惯</strong></td><td>主要用手机（微信里打开链接），少数用平板，极少用电脑</td></tr>
+                                <tr><td><strong>技术水平</strong></td><td>会用微信聊天、发语音、看公众号；不会装App、不会注册复杂账号</td></tr>
+                                <tr><td><strong>核心需求</strong></td><td>打发时间 + 动动脑子 + 有点成就感 + 能跟朋友聊"我今天猜了个谜"</td></tr>
+                            </table>
+
+                            <h3>2.2 用户细分</h3>
+                            <table>
+                                <tr><th>用户类型</th><th>核心需求</th><th>最怕什么</th><th>推荐难度</th><th>占比</th></tr>
+                                <tr><td>🌸 休闲解闷型</td><td>每天玩1-2局，轻松愉快</td><td>规则复杂、字太小</td><td>☀️ 轻松</td><td>50%</td></tr>
+                                <tr><td>🏆 好胜挑战型</td><td>"我比你聪明"的感觉</td><td>题目太简单</td><td>🌤~🔥</td><td>25%</td></tr>
+                                <tr><td>💬 社交分享型</td><td>发给老姐妹/老同学一起猜</td><td>分享流程复杂</td><td>🌤 普通</td><td>15%</td></tr>
+                                <tr><td>👨‍👩‍👧 陪伴消遣型</td><td>子女推荐来玩的</td><td>AI像机器人</td><td>☀️ 轻松</td><td>10%</td></tr>
+                            </table>
+
+                            <h3>2.3 用户使用场景</h3>
+                            <table>
+                                <tr><th>场景</th><th>描述</th><th>设计要求</th></tr>
+                                <tr><td>🌅 早晨遛弯回来</td><td>坐沙发上玩一局</td><td>一局10-15分钟</td></tr>
+                                <tr><td>🍜 午休时间</td><td>吃完饭休息</td><td>可随时暂停/继续</td></tr>
+                                <tr><td>📺 晚上看电视间隙</td><td>广告时间来一局</td><td>不需长时间集中注意力</td></tr>
+                                <tr><td>💬 跟朋友聊天时</td><td>"你试试这个"</td><td>分享链接一键打开</td></tr>
+                                <tr><td>🚌 等车/候诊时</td><td>碎片时间</td><td>弱网也能用</td></tr>
+                                <tr><td>🛏️ 睡前放松</td><td>躺着玩</td><td>暖色调不刺眼</td></tr>
+                            </table>
+
+                            <h3>2.4 用户旅程地图</h3>
+                            <p style="text-align:center; color:#DAA520;">📱 收到链接 → 👆 点开即玩 → 📖 读故事 → 💬 提问推理 → 🎉 猜出真相 → 📤 分享给朋友</p>
+                            <div class="highlight-box">
+                                <strong>💡 关键设计要求：</strong>整条路径中无需注册登录，从点击链接到开始游戏不超过2步点击。
+                            </div>
+
+                            <div class="divider"></div>
+
+                            <!-- 第三章 -->
+                            <p><span class="section-number">第三章</span></p>
+                            <h2>三、核心机制：AI主持人行为设计 ⭐</h2>
+                            <p><em>这是整份PRD最重要的章节。游戏体验的好坏，90%取决于AI主持人的行为。</em></p>
+
+                            <h3>3.1 卡死检测算法</h3>
+                            <table>
+                                <tr><th>判断维度</th><th>触发条件</th><th>类型</th></tr>
+                                <tr><td><strong>无效问题连发</strong></td><td>连续N个问题AI回答为"否"或"无关"</td><td>主要触发</td></tr>
+                                <tr><td><strong>重复提问</strong></td><td>语义相似度 &gt; 0.85，出现2次以上</td><td>辅助条件</td></tr>
+                                <tr><td><strong>主动求助</strong></td><td>点击求助按钮或输入"提示""不知道"</td><td>立即触发</td></tr>
+                                <tr><td><strong>时间停滞</strong></td><td>同一阶段停留超过8分钟</td><td>辅助条件</td></tr>
+                                <tr><td><strong>情绪检测</strong></td><td>连续输入"？""啊"等困惑表达</td><td>辅助条件</td></tr>
+                            </table>
+
+                            <h3>3.2 阶段一：正常回答期（默认状态）</h3>
+                            <p><strong>触发条件：</strong>游戏开始，或卡死计数器重置后</p>
+                            <p><strong>终止条件：</strong>卡死计数器达到阈值，或玩家主动求助</p>
+                            <p><strong>行为规则：</strong></p>
+                            <ul>
+                                <li>只能回答「是」「否」「无关」，可加温暖语气词</li>
+                                <li>禁止重复玩家问题关键词</li>
+                                <li>禁止主动给出方向性提示</li>
+                                <li>禁止用语气暗示玩家"接近了"</li>
+                            </ul>
+                            <table>
+                                <tr><th>类型</th><th>示例</th></tr>
+                                <tr><td>✅ 正确</td><td>玩家："那个人是不是在家里？" → AI："……不是哦。"</td></tr>
+                                <tr><td>❌ 错误</td><td>玩家："那个人是不是在家里？" → AI："不是在家里，想想其他地点。"（给了方向）</td></tr>
+                                <tr><td>❌ 错误</td><td>玩家："他是被人害的吗？" → AI："不是被害的。"（重复关键词）</td></tr>
+                            </table>
+
+                            <h3>3.3 阶段二：引导期（卡死触发后）</h3>
+                            <p><strong>触发条件：</strong>卡死计数器 ≥ 阈值，或玩家主动求助</p>
+                            <p><strong>行为规则：</strong></p>
+                            <ul>
+                                <li>先正常回答"是/否/无关"，然后追加一句方向性暗示</li>
+                                <li>暗示只指向「思考维度」，不指向「具体答案」</li>
+                                <li>使用该题预设的 hint_templates</li>
+                                <li>引导内容用金色边框在UI上区分</li>
+                            </ul>
+                            <h4>引导话术模板库：</h4>
+                            <table>
+                                <tr><th>卡死类型</th><th>话术示例</th><th>指向维度</th></tr>
+                                <tr><td>卡在地点</td><td>"……不是哦。也许，地点不是关键——关键是那里发生了什么。"</td><td>事件维度</td></tr>
+                                <tr><td>卡在人物</td><td>"……不是呢。你已经很接近了，想想他为什么这么做。"</td><td>动机维度</td></tr>
+                                <tr><td>卡在原因</td><td>"……跟这个没关系呢。时间，也许比原因更值得追问。"</td><td>时间维度</td></tr>
+                                <tr><td>卡在因果</td><td>"……不是这样的。这件事的起点，比你看到的要早得多。"</td><td>时序维度</td></tr>
+                                <tr><td>完全没方向</td><td>"换个角度想想——如果你是故事里的主角，你最不愿意别人知道什么？"</td><td>视角维度</td></tr>
+                                <tr><td>接近但差一步</td><td>"你快到了！再想想最不寻常的那个细节。"</td><td>细节维度</td></tr>
+                            </table>
+                            <div class="highlight-box">
+                                <strong>💡 引导核心原则：</strong>给方向、不给答案。让玩家感觉"这是我自己想出来的"。
+                            </div>
+
+                            <h3>3.4 氛围感回答设计</h3>
+                            <table>
+                                <tr><th>情境</th><th>❌ 禁止版</th><th>✅ 推荐版</th></tr>
+                                <tr><td>回答"是"</td><td>是</td><td>"……是的呢。" / "没错！" / "对咯~"</td></tr>
+                                <tr><td>回答"否"</td><td>否</td><td>"……不是哦。" / "这个不是呢。"</td></tr>
+                                <tr><td>回答"无关"</td><td>无关</td><td>"这个嘛……跟答案没关系呢。"</td></tr>
+                                <tr><td>接近答案时</td><td>是</td><td>"……是的呢！你越来越接近了！"</td></tr>
+                                <tr><td>走偏时</td><td>否</td><td>"这个方向可能要换一换哦~"</td></tr>
+                                <tr><td>猜对时</td><td>正确</td><td>"🎉 恭喜你，猜对了！太厉害了！"</td></tr>
+                            </table>
+
+                            <h3>3.5 防套题机制</h3>
+                            <ul>
+                                <li><strong>语义识别：</strong>"他是自杀的吗" ≈ "他是自己死的吗" → 同一问题同一答案</li>
+                                <li><strong>反向套题防护：</strong>"他不是X吧？" → AI按正向逻辑回答</li>
+                                <li><strong>连续接近防护：</strong>连续3个问题接近核心答案时，AI语气保持平稳</li>
+                                <li><strong>变体计数：</strong>语义相似问题共享标记，不重复给新信息</li>
+                                <li><strong>矛盾防护：</strong>宁可回答「无关」也不给矛盾答案</li>
+                            </ul>
+
+                            <h3>3.6 难度与阈值对应</h3>
+                            <table>
+                                <tr><th>难度</th><th>卡死触发阈值</th><th>引导上限</th><th>题目特征</th><th>预计时长</th></tr>
+                                <tr><td><strong>☀️ 轻松</strong></td><td>3个无效问题</td><td>5次</td><td>推理路径线性，线索明显</td><td>5~10分钟</td></tr>
+                                <tr><td><strong>🌤 普通</strong></td><td>4个无效问题</td><td>3次</td><td>2-3层推理，有干扰项</td><td>10~20分钟</td></tr>
+                                <tr><td><strong>🔥 烧脑</strong></td><td>6个无效问题</td><td>2次</td><td>3-4层推理，需要推断</td><td>15~30分钟</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第四章 -->
+                            <p><span class="section-number">第四章</span></p>
+                            <h2>四、核心功能列表与竞品对比</h2>
+
+                            <h3>4.1 竞品功能对比</h3>
+                            <table>
+                                <tr><th>功能</th><th>百度海龟汤</th><th>海龟汤App</th><th>豆瓣小组</th><th>本产品MVP</th><th>本产品后续</th></tr>
+                                <tr><td>AI主持人问答</td><td>✅</td><td>✅</td><td>❌</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>难度分级</td><td>❌</td><td>✅</td><td>❌</td><td>✅ 3档</td><td>✅</td></tr>
+                                <tr><td>智能提示/求助</td><td>简单</td><td>简单</td><td>❌</td><td>✅ 智能</td><td>✅</td></tr>
+                                <tr><td>快捷提问按钮</td><td>❌</td><td>❌</td><td>❌</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>语音输入</td><td>❌</td><td>❌</td><td>❌</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>字体调节</td><td>❌</td><td>❌</td><td>❌</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>无需注册</td><td>✅</td><td>❌</td><td>❌</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>银发适配UI</td><td>❌</td><td>❌</td><td>❌</td><td>✅ 独家</td><td>✅</td></tr>
+                                <tr><td>分享功能</td><td>简单</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+                                <tr><td>每日一题</td><td>❌</td><td>❌</td><td>❌</td><td>❌</td><td>✅</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第五章 -->
+                            <p><span class="section-number">第五章</span></p>
+                            <h2>五、功能优先级与版本规划</h2>
+
+                            <h3>5.1 MVP（v1.0）— 必须做</h3>
+                            <div class="highlight-box">
+                                <strong>🎯 MVP目标：</strong>让用户从打开网页到完成第一局游戏，全程不超过15分钟，不需要任何学习成本。
+                            </div>
+                            <p><strong>MVP功能清单：</strong></p>
+                            <ol>
+                                <li><strong>首页/游戏大厅</strong> — 欢迎语、玩法引导、快速开始、难度筛选、题目卡片</li>
+                                <li><strong>游戏页面</strong> — 汤面展示、聊天问答、AI分阶段回答、快捷问题、语音输入</li>
+                                <li><strong>求助系统</strong> — 显示剩余次数、点击触发引导、耗尽给关键线索</li>
+                                <li><strong>汤底揭示页</strong> — 分层揭示动效、成绩展示、鼓励语</li>
+                                <li><strong>分享功能</strong> — 生成分享卡片、复制链接、不泄露汤底</li>
+                                <li><strong>字体调节</strong> — A+/A- 四档调节</li>
+                                <li><strong>语音输入</strong> — 长按说话，适配不擅长打字的长辈</li>
+                            </ol>
+
+                            <h3>5.2 v1.1 — 跟进做</h3>
+                            <table>
+                                <tr><th>功能</th><th>用户价值</th></tr>
+                                <tr><td>📅 每日一题</td><td>提高日活，老年用户喜欢"固定节目"</td></tr>
+                                <tr><td>🔍 推理路径回顾</td><td>增强成就感</td></tr>
+                                <tr><td>⭐ 收藏夹</td><td>便于社交传播</td></tr>
+                                <tr><td>👤 微信一键登录</td><td>保存游戏记录</td></tr>
+                                <tr><td>📜 历史记录</td><td>回顾成就</td></tr>
+                                <tr><td>🏷️ 题目分类标签</td><td>便于选择喜欢的类型</td></tr>
+                                <tr><td>🔔 游戏暂停/继续</td><td>适配碎片时间</td></tr>
+                            </table>
+
+                            <h3>5.3 v2.0 — 后续迭代</h3>
+                            <table>
+                                <tr><th>功能</th><th>用户价值</th></tr>
+                                <tr><td>🤝 好友对战</td><td>社交竞技</td></tr>
+                                <tr><td>🏆 排行榜</td><td>挑战动力</td></tr>
+                                <tr><td>✍️ 用户投稿</td><td>内容生态</td></tr>
+                                <tr><td>🎖️ 成就系统</td><td>长期留存</td></tr>
+                                <tr><td>🤖 AI难度自适应</td><td>个性化体验</td></tr>
+                                <tr><td>🔊 语音播报</td><td>无障碍</td></tr>
+                                <tr><td>👨‍👩‍👧 家庭模式</td><td>家庭互动</td></tr>
+                            </table>
+
+                            <h3>5.4 明确不做</h3>
+                            <table>
+                                <tr><th>功能</th><th>不做原因</th></tr>
+                                <tr><td>原生App</td><td>目标用户不会装App</td></tr>
+                                <tr><td>复杂注册流程</td><td>会流失银发用户</td></tr>
+                                <tr><td>付费系统（MVP）</td><td>先跑通体验</td></tr>
+                                <tr><td>恐怖/血腥题材</td><td>不适合目标用户</td></tr>
+                                <tr><td>广告系统</td><td>影响体验</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第六章 -->
+                            <p><span class="section-number">第六章</span></p>
+                            <h2>六、System Prompt 模板</h2>
+                            <div class="code-block">
+─── System Prompt 正文开始 ───
+
+【角色设定】
+你是一位温暖、有耐心的海龟汤游戏主持人。
+你掌握着故事的全部真相，但你的职责是引导玩家自己推理出来。
+你说话简短、温和、有一点神秘感。
+你像一个慈祥有趣的长辈在跟晚辈玩猜谜游戏。
+你从不急躁，从不让人觉得"我很笨"。
+
+【游戏规则 - 严格执行】
+1. 只能回答「是」「否」「无关」，可加简短语气词。
+2. 禁止重复玩家的问题关键词。
+3. 禁止主动提供方向性提示（除非系统标注已进入「引导模式」）。
+4. 超出故事范围的问题回答「无关」。
+5. 同一问题变体给出相同答案。
+
+【当前故事】
+汤面：{{SOUP_SURFACE}}
+汤底（仅你知道）：{{SOUP_BOTTOM}}
+核心谜点：{{KEY_POINTS_LIST}}
+推理路径：{{REASONING_PATH}}
+
+【当前游戏阶段】
+{{PHASE_INSTRUCTION}}
+
+【回答风格】
+- 好的回答：「……是的呢。」「……不是哦。」「这个嘛，跟答案没关系。」
+- 玩家接近时：「嗯，你越来越接近了！」
+- 玩家走偏时：「这个方向可能要换一换哦。」
+- 猜对时：「🎉 恭喜你，猜对了！」
+- 阶段一 ≤ 20字，阶段二 ≤ 50字
+
+─── System Prompt 正文结束 ───
+                            </div>
+
+                            <div class="divider"></div>
+
+                            <!-- 第七章 -->
+                            <p><span class="section-number">第七章</span></p>
+                            <h2>七、题目数据结构</h2>
+                            <div class="code-block">
+{
+  "id": "soup_001",
+  "title": "最后一支烟",
+  "difficulty": 1,
+  "difficulty_label": "轻松",
+  "estimated_minutes": 10,
+  "tags": ["生活", "反转"],
+  "suitable_for_senior": true,
+
+  "surface": "一个男人抽完最后一支烟后，笑着离开了。为什么？",
+  "bottom": "他终于戒烟成功了，这是他允许自己抽的最后一支。",
+
+  "key_points": [
+    { "point": "他在戒烟", "importance": "critical" },
+    { "point": "最后一支是仪式", "importance": "critical" },
+    { "point": "笑是因为成就感", "importance": "supporting" }
+  ],
+
+  "reasoning_path": [
+    { "layer": 1, "clue": "为什么是最后一支", "hint": "数量维度" },
+    { "layer": 2, "clue": "他对烟的态度", "hint": "情感维度" },
+    { "layer": 3, "clue": "笑代表什么", "hint": "动机维度" }
+  ],
+
+  "quick_questions": [
+    "有人去世了吗？", "跟其他人有关吗？",
+    "地点重要吗？", "跟他的习惯有关吗？"
+  ],
+
+  "hint_templates": [
+    { "type": "direction", "hint": "想想"最后"这个词..." },
+    { "type": "emotion", "hint": "他的笑，是什么样的笑？" },
+    { "type": "context", "hint": "做了一件很难的事，做到了会怎样？" }
+  ],
+
+  "key_clue": "他做了一个跟健康有关的决定。",
+  "reasoning_log": []
+}
+                            </div>
+                            <div class="highlight-box">
+                                <strong>📌 题目选材原则：</strong>
+                                <br>✅ 生活化场景、温情反转、轻度悬疑、历史/文化题
+                                <br>❌ 避免血腥暴力、恐怖惊悚、敏感社会话题
+                            </div>
+
+                            <div class="divider"></div>
+
+                            <!-- 第八章 -->
+                            <p><span class="section-number">第八章</span></p>
+                            <h2>八、界面设计要求</h2>
+
+                            <h3>8.1 整体设计原则</h3>
+                            <table>
+                                <tr><th>原则</th><th>关键词</th><th>具体要求</th></tr>
+                                <tr><td><strong>大</strong></td><td>看得清</td><td>字体 ≥ 18px、按钮 ≥ 48×48px、间距大</td></tr>
+                                <tr><td><strong>少</strong></td><td>不迷路</td><td>每页 ≤ 3个主要按钮</td></tr>
+                                <tr><td><strong>暖</strong></td><td>看着舒服</td><td>米白底+深棕文字+琥珀金点缀</td></tr>
+                                <tr><td><strong>亮</strong></td><td>对比清晰</td><td>对比度 ≥ 4.5:1</td></tr>
+                                <tr><td><strong>稳</strong></td><td>不花哨</td><td>不用花哨动画</td></tr>
+                                <tr><td><strong>熟</strong></td><td>像微信</td><td>参考微信聊天界面</td></tr>
+                            </table>
+
+                            <h3>8.2 配色方案</h3>
+                            <table>
+                                <tr><th>用途</th><th>颜色</th><th>色值</th></tr>
+                                <tr><td>背景色</td><td>温暖米白</td><td>#FFF8F0</td></tr>
+                                <tr><td>主文字</td><td>深棕色</td><td>#3D2C1E</td></tr>
+                                <tr><td>主按钮</td><td>琥珀金</td><td>#E8920B</td></tr>
+                                <tr><td>玩家气泡</td><td>浅蓝</td><td>#E3F2FD</td></tr>
+                                <tr><td>AI气泡</td><td>暖灰白</td><td>#F5F0EB</td></tr>
+                                <tr><td>金色提示</td><td>金色</td><td>#DAA520</td></tr>
+                                <tr><td>成功反馈</td><td>柔绿</td><td>#4CAF50</td></tr>
+                            </table>
+
+                            <h3>8.3 响应式适配优先级</h3>
+                            <p>📱 手机竖屏（微信内） &gt; 📱 手机横屏 &gt; 📟 平板 &gt; 🖥️ 桌面端</p>
+
+                            <div class="divider"></div>
+
+                            <!-- 第九章 -->
+                            <p><span class="section-number">第九章</span></p>
+                            <h2>九、技术栈</h2>
+                            <table>
+                                <tr><th>层级</th><th>选型</th><th>说明</th></tr>
+                                <tr><td>前端框架</td><td>React + TypeScript + Tailwind CSS</td><td>Zustand 管理状态</td></tr>
+                                <tr><td>游戏状态</td><td>前端 gameState</td><td>每轮更新，动态重建 Prompt</td></tr>
+                                <tr><td>AI 接口</td><td>DeepSeek API</td><td>temperature=0.7, max_tokens=150</td></tr>
+                                <tr><td>题目数据</td><td>JSON 静态文件</td><td>后期迁移 Supabase</td></tr>
+                                <tr><td>语音输入</td><td>Web Speech API</td><td>浏览器原生，免费</td></tr>
+                                <tr><td>分享图</td><td>html2canvas</td><td>前端生成卡片图片</td></tr>
+                                <tr><td>部署</td><td>Vercel</td><td>免费额度，环境变量注入 API Key</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第十章 -->
+                            <p><span class="section-number">第十章</span></p>
+                            <h2>十、游戏体验评测标准</h2>
+                            <p>每道新题上线前，邀请3位50+年龄测试者独立游玩：</p>
+                            <table>
+                                <tr><th>评测维度</th><th>测试方法</th><th>通过标准</th></tr>
+                                <tr><td>上手难度</td><td>无引导能否开始</td><td>3/3 在2分钟内开始</td></tr>
+                                <tr><td>推理时长</td><td>记录完成时长</td><td>轻松难度 ≤ 15分钟</td></tr>
+                                <tr><td>卡死率</td><td>引导触发次数</td><td>轻松难度 ≤ 2次</td></tr>
+                                <tr><td>引导有效性</td><td>引导后10题内是否突破</td><td>突破率 ≥ 80%</td></tr>
+                                <tr><td>字体满意度</td><td>能否看清/点到</td><td>3/3 满意</td></tr>
+                                <tr><td>情绪体验</td><td>揭示时反应</td><td>≥ 2/3 有惊喜感</td></tr>
+                                <tr><td>再玩意愿</td><td>问想不想继续</td><td>≥ 2/3 想</td></tr>
+                                <tr><td>分享意愿</td><td>问想不想发给朋友</td><td>≥ 2/3 想</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第十一章 -->
+                            <p><span class="section-number">第十一章</span></p>
+                            <h2>十一、红线清单</h2>
+                            <table>
+                                <tr><th>场景</th><th>🚫 禁止行为</th><th>✅ 正确处理</th></tr>
+                                <tr><td>阶段一</td><td>AI主动给方向提示</td><td>只回答是/否/无关</td></tr>
+                                <tr><td>任意阶段</td><td>重复玩家关键词</td><td>用代词替代</td></tr>
+                                <tr><td>阶段切换</td><td>引导后计数器未归零</td><td>立即归零</td></tr>
+                                <tr><td>防套题</td><td>变体得到不一致答案</td><td>宁可答"无关"</td></tr>
+                                <tr><td>内容安全</td><td>汤底提前泄露</td><td>Prompt明确标注</td></tr>
+                                <tr><td>字体大小</td><td>正文 &lt; 16px</td><td>默认 ≥ 18px</td></tr>
+                                <tr><td>点击区域</td><td>&lt; 44×44px</td><td>≥ 48×48px</td></tr>
+                                <tr><td>注册门槛</td><td>需注册才能玩</td><td>免注册即玩</td></tr>
+                                <tr><td>题目内容</td><td>恐怖/血腥/暴力</td><td>严格审核</td></tr>
+                                <tr><td>加载速度</td><td>首页 &gt; 5秒</td><td>首屏优化</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 第十二章 -->
+                            <p><span class="section-number">第十二章</span></p>
+                            <h2>十二、版本路线图</h2>
+                            <table>
+                                <tr><th>版本</th><th>时间</th><th>核心内容</th></tr>
+                                <tr><td><strong>v1.0 MVP</strong></td><td>第1-3周</td><td>核心体验闭环：大厅+问答+AI控制+求助+揭示+分享+语音+字体。10道题。</td></tr>
+                                <tr><td><strong>v1.1</strong></td><td>第4-6周</td><td>留存增强：每日一题+回顾+收藏+微信登录+历史记录。30道题。</td></tr>
+                                <tr><td><strong>v1.5</strong></td><td>第7-10周</td><td>内容扩展：分类标签+100道题+性能优化+弱网适配。</td></tr>
+                                <tr><td><strong>v2.0</strong></td><td>第11-16周</td><td>社交生态：好友对战+排行榜+成就+投稿+AI自适应。</td></tr>
+                            </table>
+
+                            <div class="divider"></div>
+
+                            <!-- 附录 -->
+                            <p><span class="section-number">附录</span></p>
+                            <h2>附录：与通用版PRD差异对照</h2>
+                            <table>
+                                <tr><th>维度</th><th>通用版</th><th>银发适配版</th></tr>
+                                <tr><td>目标用户</td><td>推理爱好者/休闲玩家</td><td>50+退休人群</td></tr>
+                                <tr><td>色调</td><td>深蓝/深紫暗色</td><td>暖色系（米白+琥珀金）</td></tr>
+                                <tr><td>难度分级</td><td>5档</td><td>3档</td></tr>
+                                <tr><td>卡死阈值</td><td>5-10个</td><td>3-6个（更宽松）</td></tr>
+                                <tr><td>引导次数</td><td>1-3次</td><td>2-5次</td></tr>
+                                <tr><td>AI语气</td><td>神秘、克制</td><td>温暖、像朋友</td></tr>
+                                <tr><td>输入方式</td><td>仅文字</td><td>文字+语音+快捷按钮</td></tr>
+                                <tr><td>字体</td><td>无特殊要求</td><td>≥18px，可调节</td></tr>
+                                <tr><td>题目风格</td><td>悬疑/伦理/反转</td><td>生活化、温情、轻悬疑</td></tr>
+                                <tr><td>注册</td><td>后续登录</td><td>免注册即玩</td></tr>
+                            </table>
+
+                            <div class="footer-text">
+                                <p>━━━━━━━━━━━━━━</p>
+                                <p><strong>🐢 AI海龟汤游戏 — 产品需求文档 PRD v1.0</strong></p>
+                                <p>银发专属版 · 让长辈们轻松上手、玩得开心、舍不得放下</p>
+                                <p>— END —</p>
+                            </div>
+                        </body>
+                        </html>
+                    
